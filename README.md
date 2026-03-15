@@ -1,112 +1,148 @@
-# 👋 Olá, eu sou Tiago Antoniazi
+# 👋 Hi, I'm Tiago Antoniazi
 
 💻 **Backend Engineer | Ruby on Rails | SQL | DevOps**
 
-Desenvolvedor backend com foco em **alta performance, arquitetura de sistemas e automação de infraestrutura**.
+Backend engineer focused on **high-performance systems, scalable architectures, and infrastructure automation**.
 
-Tenho experiência em desenvolvimento de APIs escaláveis, otimização de queries SQL complexas e deploy de aplicações em ambientes Linux e AWS.
-
----
-
-## 🚀 Tecnologias
-
-* **Backend:** Ruby, Ruby on Rails, PHP
-* **Banco de dados:** PostgreSQL, MySQL, SQL Server
-* **Infraestrutura:** Docker, Linux, Nginx, Apache
-* **Cloud:** AWS (EKS, ECS, RDS)
-* **CI/CD:** GitHub Actions, CodeBuild
-* **Mensageria e Jobs:** Sidekiq, Redis
+I specialize in building **robust APIs, optimizing complex SQL queries, and deploying production systems on Linux and AWS environments**. I enjoy improving system performance, automating infrastructure, and designing maintainable backend architectures.
 
 ---
 
-## 🔥 Projetos em destaque
+# 🚀 Tech Stack
 
-### 🚀 rails-performance-lab
+### Backend
+- Ruby
+- Ruby on Rails
+- PHP
 
-Laboratório de otimização de queries SQL em Ruby on Rails.
+### Databases
+- PostgreSQL
+- MySQL
+- SQL Server
+- Advanced SQL optimization
 
-Inclui exemplos de:
+### Infrastructure
+- Docker
+- Linux
+- Nginx
+- Apache
 
-* N+1 queries
-* uso correto de indexes
-* EXPLAIN ANALYZE
-* materialized views
-* otimização de joins
+### Cloud
+- AWS
+  - EKS
+  - ECS
+  - RDS
 
----
+### CI/CD
+- GitHub Actions
+- AWS CodeBuild
+- Automated deployment pipelines
 
-### ⚡ sidekiq-batch-dashboard
-
-Interface web para monitorar batches do Sidekiq.
-
-Recursos:
-
-* monitoramento de batches
-* progresso de execução
-* jobs falhados
-* estatísticas de processamento
-
----
-
-### ☁️ aws-cost-saver
-
-Scripts para reduzir custos na AWS automaticamente.
-
-Recursos:
-
-* start/stop automático de RDS
-* resize de ECS
-* agendamentos com EventBridge
+### Background Processing
+- Sidekiq
+- Redis
+- Distributed job processing
 
 ---
 
-### 🐳 rails-docker-production
+# 🔥 Featured Projects
 
-Template completo para rodar aplicações Rails em produção com Docker.
+## 🚀 rails-performance-lab
 
-Inclui:
+A laboratory focused on **Rails and SQL performance optimization**.
 
-* Dockerfile otimizado
-* docker-compose
-* Nginx
-* Sidekiq
-* PostgreSQL
+Includes practical examples of:
 
----
-
-### 🐧 linux-server-bootstrap
-
-Automação para configuração de servidores Linux para produção.
-
-Configura automaticamente:
-
-* Docker
-* Nginx
-* SSL
-* Fail2ban
-* Firewall
+- N+1 query problems
+- Proper database indexing strategies
+- `EXPLAIN ANALYZE`
+- Materialized views
+- Join optimization
+- Query refactoring for high performance
 
 ---
 
-## 📊 Estatísticas GitHub
+## ⚡ sidekiq-batch-dashboard
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tantoniazi\&show_icons=true\&theme=tokyonight)
+A web interface to **monitor Sidekiq batch processing in real time**.
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tantoniazi\&layout=compact\&theme=tokyonight)
+Features:
 
----
-
-## 🧠 Interesses
-
-* Performance de banco de dados
-* Arquitetura backend
-* Sistemas distribuídos
-* DevOps e automação
-* Infraestrutura em cloud
+- Batch monitoring
+- Execution progress tracking
+- Failed job visualization
+- Processing statistics
+- Operational insights for background jobs
 
 ---
 
-## 📫 Contato
+## ☁️ aws-cost-saver
 
-* LinkedIn
-* Email
+Automation scripts designed to **reduce AWS infrastructure costs**.
+
+Features:
+
+- Automatic start/stop for RDS instances
+- ECS service resizing
+- Scheduled scaling using EventBridge
+- Infrastructure cost optimization
+
+---
+
+## 🐳 rails-docker-production
+
+A **production-ready template** to deploy Rails applications using Docker.
+
+Includes:
+
+- Optimized Dockerfile
+- Docker Compose setup
+- Nginx configuration
+- Sidekiq workers
+- PostgreSQL integration
+- Production environment best practices
+
+---
+
+## 🐧 linux-server-bootstrap
+
+Automation scripts for **rapid provisioning of production-ready Linux servers**.
+
+Automatically configures:
+
+- Docker
+- Nginx
+- SSL certificates
+- Fail2ban
+- Firewall
+- Basic security hardening
+
+---
+
+# 🧠 Areas of Interest
+
+- Database performance optimization
+- Backend architecture
+- Distributed systems
+- DevOps and infrastructure automation
+- Cloud infrastructure
+- High-performance backend services
+
+---
+
+# 📊 GitHub Statistics
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=tantoniazi&show_icons=true&theme=tokyonight)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=tantoniazi&layout=compact&theme=tokyonight)
+
+---
+
+# 📫 Contact
+
+- [LinkedIn](https://www.linkedin.com/in/tantoniazi/)
+- 📧 Email: [tantoniazi@conexus-systems.com.br](mailto:tantoniazi@conexus-systems.com.br)
+
+---
+
+⭐ If you find my projects useful, feel free to star them and follow my work.
